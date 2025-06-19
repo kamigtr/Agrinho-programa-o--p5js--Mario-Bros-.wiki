@@ -1,0 +1,1 @@
+[https://docs.google.com/document/d/1zmoIhgpquBMgomFEKoQQx3aq_67IyCHvK_ImiuMWJqg/edit?usp=drivesdk](https://github.com/kamigtr/Agrinho-programa-o--p5js--Mario-Bros-.wiki.git)
